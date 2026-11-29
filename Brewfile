@@ -19,8 +19,6 @@ brew "atuin"
 brew "autoconf"
 # Tool for generating GNU Standards-compliant Makefiles
 brew "automake"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Bash scripts that integrate bat with various command-line tools
@@ -43,6 +41,8 @@ brew "droast"
 brew "duf"
 # Perl lib for reading and writing EXIF metadata
 brew "exiftool"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Modern, maintained replacement for ls
 brew "eza"
 # Like neofetch, but much faster because written mostly in C
@@ -207,8 +207,6 @@ brew "fraluc06/tap/filen-cli", trusted: true
 brew "fraluc06/tap/mkvtea", trusted: true
 # App for managing battery charging
 cask "batfi"
-# Web browser focusing on privacy
-cask "brave-browser"
 # Image, video and clipboard optimiser
 cask "clop"
 # Database management tool
