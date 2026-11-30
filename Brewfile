@@ -41,8 +41,6 @@ brew "droast"
 brew "duf"
 # Perl lib for reading and writing EXIF metadata
 brew "exiftool"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Modern, maintained replacement for ls
 brew "eza"
 # Like neofetch, but much faster because written mostly in C
@@ -125,6 +123,8 @@ brew "noodle"
 brew "nushell"
 # Command-line Git information tool
 brew "onefetch"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Painless compression and decompression for your terminal
 brew "ouch"
 # Swiss-army knife of markup format conversion
