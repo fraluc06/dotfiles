@@ -219,6 +219,7 @@ cask "discord"
 cask "filen"
 # Video editor
 cask "filmcraft"
+# Coding font with conventional letterforms featuring Nerd Fonts icons
 cask "font-maple-mono-normal-nf"
 # High-performance media conversion utility
 cask "66hex/frame/frame", trusted: true
