@@ -205,6 +205,8 @@ brew "fraluc06/ffmpeg-svt-av1-essential/svt-av1-essential", trusted: true
 brew "fraluc06/tap/filen-cli", trusted: true
 # Blazing-fast batch processing tool for managing anime/TV series MKV libraries
 brew "fraluc06/tap/mkvtea", trusted: true
+# Chromium-based web browser with a vertical tab sidebar
+cask "ardia"
 # App for managing battery charging
 cask "batfi"
 # Image, video and clipboard optimiser
@@ -219,6 +221,8 @@ cask "discord"
 cask "filen"
 # Video editor
 cask "filmcraft"
+# Multi-protocol download manager
+cask "fluxdown"
 # Coding font with conventional letterforms featuring Nerd Fonts icons
 cask "font-maple-mono-normal-nf"
 # High-performance media conversion utility
