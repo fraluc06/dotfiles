@@ -1,10 +1,8 @@
 tap "66hex/frame", "https://github.com/66HEX/homebrew-frame"
-tap "anomalyco/tap", trusted: true
 tap "fraluc06/ffmpeg-svt-av1-essential", trusted: true
 tap "fraluc06/tap", trusted: true
 tap "homebrew/cask"
 tap "homebrew/core"
-tap "libracoder/kiri"
 # Static analysis and lint tool, for (ba)sh scripts
 brew "shellcheck"
 # Static checker for GitHub Actions workflow files
@@ -123,6 +121,10 @@ brew "noodle"
 brew "nushell"
 # Command-line Git information tool
 brew "onefetch"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# AI coding agent, built for the terminal
+brew "opencode"
 # Cryptography and SSL/TLS Toolkit
 brew "openssl@3"
 # Painless compression and decompression for your terminal
@@ -143,8 +145,6 @@ brew "poppler"
 brew "proton-pass-cli"
 # SVG rendering tool and library
 brew "resvg"
-# Search tool like grep and The Silver Searcher
-brew "ripgrep"
 # Intuitive find & replace CLI
 brew "sd"
 # 7-Zip is a file archiver with a high compression ratio
@@ -191,8 +191,6 @@ brew "zellij"
 brew "zizmor"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
-# OpenCode V2 - the AI coding agent for the terminal
-brew "anomalyco/tap/opencode-v2", trusted: true
 # Play, record, convert, and stream audio and video (with SVT-AV1-Essential)
 brew "fraluc06/ffmpeg-svt-av1-essential/ffmpeg", trusted: true
 # C library for HDR10+ metadata parsing and writing
@@ -205,12 +203,12 @@ brew "fraluc06/ffmpeg-svt-av1-essential/svt-av1-essential", trusted: true
 brew "fraluc06/tap/filen-cli", trusted: true
 # Blazing-fast batch processing tool for managing anime/TV series MKV libraries
 brew "fraluc06/tap/mkvtea", trusted: true
-# Chromium-based web browser with a vertical tab sidebar
-cask "ardia"
 # App for managing battery charging
 cask "batfi"
 # Image, video and clipboard optimiser
 cask "clop"
+# Chromium-based web browser
+cask "cra"
 # Database management tool
 cask "dbx"
 # Presentation editor
@@ -239,8 +237,8 @@ cask "handy"
 cask "iina"
 # iOS Sideloading Companion
 cask "iloader"
-# Container runtime compatible with the Docker CLI, Compose and buildx
-cask "libracoder/kiri/kiri", trusted: true
+# Container runtime that runs Docker images in a Linux VM
+cask "kiri"
 # Open-source cross-platform alternative to AirDrop
 cask "localsend"
 # Ventoy installer and disk image flasher
