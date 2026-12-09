@@ -287,6 +287,8 @@ cask "tolaria"
 cask "transmit"
 # Virtual machines UI using QEMU
 cask "utm"
+# Vector editor
+cask "vectorcraft"
 # Open-source code editor
 cask "visual-studio-code"
 # Menu bar toolkit with keep-awake, system monitor and volume mixer
