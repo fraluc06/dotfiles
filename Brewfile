@@ -135,6 +135,8 @@ brew "pandoc"
 brew "pastel"
 # PDF processor written in Go
 brew "pdfcpu"
+# Headless PhotoCraft engine to convert, inspect and batch-edit images
+brew "photocraft-cli"
 # Pins GitHub Actions to full hashes and versions
 brew "pinact"
 # Package compiler and linker metadata toolkit
@@ -179,6 +181,8 @@ brew "tuicr"
 brew "typst"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
+# Headless VectorCraft CLI and MCP server to convert, inspect and script artwork
+brew "vectorcraft-cli"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
 # Your CLI home video recorder
@@ -209,6 +213,8 @@ cask "batfi"
 cask "clop"
 # Chromium-based web browser
 cask "cra"
+# Reverse-engineering and app rebuilding tool
+cask "craft-anything"
 # Database management tool
 cask "dbx"
 # Presentation editor
