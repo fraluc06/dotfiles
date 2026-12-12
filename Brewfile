@@ -271,6 +271,8 @@ cask "qlmarkdown"
 cask "quicklook-video"
 # Disk space analyzer
 cask "radix"
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
 # 7-Zip derivative GUI based on mcmilk/7-Zip-zstd
 cask "shichizip-zs"
 # Music streaming service
