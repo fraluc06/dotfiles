@@ -58,7 +58,6 @@ pin_todos = true
 idle_animation = false
 prompt_entry_animation = true
 disabled_animations = []
-diff_line_wrap = true
 performance = ""
 animation_fps = 60
 redraw_fps = 60
@@ -113,15 +112,22 @@ tool_profile = "acp"
 
 [auth]
 trusted_external_sources = []
+trusted_external_source_paths = [
+    "copilot_config_json|/users/francesco/.copilot/config.json",
+    "gemini_cli_oauth_creds|/users/francesco/.gemini/oauth_creds.json",
+    "opencode_auth_json|/users/francesco/.local/share/opencode/auth.json",
+]
 
 [provider]
 openai_reasoning_effort = "low"
+anthropic_cache_ttl_1h = true
 openai_service_tier = "priority"
 openai_native_compaction_mode = "auto"
 openai_native_compaction_threshold_tokens = 200000
 preserve_reasoning_context = true
 cross_provider_failover = "countdown"
 same_provider_account_failover = true
+gemini_force_oauth = false
 stream_idle_timeout_secs = 180
 max_retries = 8
 retry_backoff_cap_secs = 30
@@ -131,6 +137,8 @@ retry_backoff_cap_secs = 30
 [agents]
 swarm_spawn_mode = "inline"
 swarm_strip_layout = "vertical"
+memory_jev_provider = "auto"
+memory_jev_threshold = 0.800000011920929
 memory_sidecar_enabled = true
 memory_rerank_cadence = 3
 memory_rerank_votes = 2
@@ -191,6 +199,7 @@ min_turns_between_compactions = 10
 topic_shift_threshold = 0.44999998807907104
 relevance_keep_threshold = 0.6499999761581421
 goal_window_turns = 5
+max_context_tokens = 0
 
 [power]
 prevent_sleep_while_streaming = true

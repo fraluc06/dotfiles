@@ -55,3 +55,10 @@ alias ll='lsd -lA --group-directories-first'
 alias la='lsd -A --group-directories-first'
 alias update-all='brew update && brew upgrade && brew cleanup'
 alias ssh='ghostty +ssh --'
+
+
+
+
+
+# Added by Kiri: its docker and kiri commands (kiri setup --uninstall removes this)
+case ":$PATH:" in *":$HOME/.kiri/bin:"*) ;; *) export PATH="$PATH:$HOME/.kiri/bin" ;; esac
