@@ -273,6 +273,8 @@ cask "quicklook-video"
 cask "radix"
 # Terminal multiplexer with persistent sessions
 cask "rex-app"
+# WebKit-based web browser
+cask "search-browser"
 # 7-Zip derivative GUI based on mcmilk/7-Zip-zstd
 cask "shichizip-zs"
 # Music streaming service
@@ -330,6 +332,7 @@ vscode "esbenp.prettier-vscode"
 vscode "formulahendry.code-runner"
 vscode "github.vscode-github-actions"
 vscode "hediet.vscode-drawio"
+vscode "immanueltikhonov.droast"
 vscode "james-yu.latex-workshop"
 vscode "kevinrose.vsc-python-indent"
 vscode "ms-azuretools.vscode-containers"
