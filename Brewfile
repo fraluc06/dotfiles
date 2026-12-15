@@ -273,6 +273,8 @@ cask "quicklook-video"
 cask "radix"
 # Terminal multiplexer with persistent sessions
 cask "rex-app"
+# Code editor
+cask "rscode"
 # WebKit-based web browser
 cask "search-browser"
 # 7-Zip derivative GUI based on mcmilk/7-Zip-zstd
@@ -299,8 +301,6 @@ cask "transmit"
 cask "utm"
 # Vector editor
 cask "vectorcraft"
-# Open-source code editor
-cask "visual-studio-code"
 # Menu bar toolkit with keep-awake, system monitor and volume mixer
 cask "vorssaint"
 # Live wallpaper app
@@ -321,43 +321,3 @@ mas "Folder Quick Look", id: 6753110395
 mas "Parchment", id: 6779987526
 mas "ScreenZen", id: 1541027222
 mas "Shareful", id: 1522267256
-vscode "aaron-bond.better-comments"
-vscode "adpyke.codesnap"
-vscode "asispts.neo-git-graph"
-vscode "astro-build.astro-vscode"
-vscode "catppuccin.catppuccin-vsc"
-vscode "dbaeumer.vscode-eslint"
-vscode "ecmel.vscode-html-css"
-vscode "esbenp.prettier-vscode"
-vscode "formulahendry.code-runner"
-vscode "github.vscode-github-actions"
-vscode "hediet.vscode-drawio"
-vscode "immanueltikhonov.droast"
-vscode "james-yu.latex-workshop"
-vscode "kevinrose.vsc-python-indent"
-vscode "ms-azuretools.vscode-containers"
-vscode "ms-ceintl.vscode-language-pack-it"
-vscode "ms-python.debugpy"
-vscode "ms-python.python"
-vscode "ms-python.vscode-pylance"
-vscode "ms-python.vscode-python-envs"
-vscode "ms-toolsai.jupyter"
-vscode "ms-toolsai.jupyter-keymap"
-vscode "ms-toolsai.jupyter-renderers"
-vscode "ms-toolsai.vscode-jupyter-cell-tags"
-vscode "ms-toolsai.vscode-jupyter-slideshow"
-vscode "ms-vscode-remote.remote-containers"
-vscode "ms-vscode-remote.remote-ssh"
-vscode "ms-vscode-remote.remote-ssh-edit"
-vscode "ms-vscode-remote.remote-wsl"
-vscode "ms-vscode-remote.vscode-remote-extensionpack"
-vscode "ms-vscode.remote-explorer"
-vscode "ms-vscode.remote-server"
-vscode "myriad-dreamin.tinymist"
-vscode "oderwat.indent-rainbow"
-vscode "onlyati.quadlet-lsp"
-vscode "pkief.material-icon-theme"
-vscode "pkief.material-product-icons"
-vscode "unifiedjs.vscode-mdx"
-vscode "xabikos.javascriptsnippets"
-vscode "yandeu.five-server"
