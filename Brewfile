@@ -211,10 +211,6 @@ brew "fraluc06/tap/mkvtea", trusted: true
 cask "batfi"
 # Image, video and clipboard optimiser
 cask "clop"
-# Chromium-based web browser
-cask "cra"
-# Reverse-engineering and app rebuilding tool
-cask "craft-anything"
 # Database management tool
 cask "dbx"
 # Presentation editor
@@ -315,8 +311,6 @@ cask "wordcraft"
 cask "yaak"
 # Multiplayer code editor
 cask "zed"
-# WebKit-based browser with built-in AI tools
-cask "zephium"
 mas "Folder Quick Look", id: 6753110395
 mas "Parchment", id: 6779987526
 mas "ScreenZen", id: 1541027222
