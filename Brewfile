@@ -211,6 +211,8 @@ brew "fraluc06/tap/mkvtea", trusted: true
 cask "batfi"
 # Image, video and clipboard optimiser
 cask "clop"
+# Chromium-based web browser
+cask "cra"
 # Database management tool
 cask "dbx"
 # Presentation editor
