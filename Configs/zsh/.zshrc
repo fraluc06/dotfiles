@@ -53,7 +53,7 @@ eval "$(atuin init zsh)"
 alias ls='lsd'
 alias ll='lsd -lA --group-directories-first'
 alias la='lsd -A --group-directories-first'
-alias update-all='brew update && brew upgrade && brew cleanup'
+alias update-all='brew update && brew upgrade'
 # alias ssh='ghostty +ssh --'
 
 
