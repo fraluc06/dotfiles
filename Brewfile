@@ -135,6 +135,8 @@ brew "pandoc"
 brew "pastel"
 # PDF processor written in Go
 brew "pdfcpu"
+# Headless PdfCraft CLI and MCP server to create, edit, inspect and fill PDFs
+brew "pdfcraft-cli"
 # Headless PhotoCraft engine to convert, inspect and batch-edit images
 brew "photocraft-cli"
 # Pins GitHub Actions to full hashes and versions
@@ -211,8 +213,6 @@ brew "fraluc06/tap/mkvtea", trusted: true
 cask "batfi"
 # Image, video and clipboard optimiser
 cask "clop"
-# Chromium-based web browser
-cask "cra"
 # Database management tool
 cask "dbx"
 # Presentation editor
@@ -277,8 +277,6 @@ cask "rscode"
 cask "search-browser"
 # 7-Zip derivative GUI based on mcmilk/7-Zip-zstd
 cask "shichizip-zs"
-# Music streaming service
-cask "spotify"
 # Quicklook extension for source files
 cask "syntax-highlight"
 # Minimal GUI for AI code agents
