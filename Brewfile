@@ -277,6 +277,8 @@ cask "rscode"
 cask "search-browser"
 # 7-Zip derivative GUI based on mcmilk/7-Zip-zstd
 cask "shichizip-zs"
+# Music streaming service
+cask "spotify"
 # Quicklook extension for source files
 cask "syntax-highlight"
 # Minimal GUI for AI code agents
