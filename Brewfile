@@ -295,6 +295,8 @@ cask "tinycast"
 cask "tolaria"
 # File transfer application
 cask "transmit"
+# Desktop application for Unsloth Studio
+cask "unsloth"
 # Virtual machines UI using QEMU
 cask "utm"
 # Vector editor
