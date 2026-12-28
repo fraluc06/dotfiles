@@ -271,8 +271,6 @@ cask "quicklook-video"
 cask "radix"
 # Terminal multiplexer with persistent sessions
 cask "rex-app"
-# Code editor
-cask "rscode"
 # WebKit-based web browser
 cask "search-browser"
 # 7-Zip derivative GUI based on mcmilk/7-Zip-zstd
