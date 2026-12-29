@@ -215,26 +215,26 @@ cask "batfi"
 cask "clop"
 # Database management tool
 cask "dbx"
-# Presentation editor
-cask "deckcraft"
 # Voice and text chat software
 cask "discord"
 # Desktop client for Filen.io
 cask "filen"
 # Video editor
 cask "filmcraft"
+# Email client
+cask "flectar-mail"
 # Multi-protocol download manager
 cask "fluxdown"
 # Coding font with conventional letterforms featuring Nerd Fonts icons
 cask "font-maple-mono-normal-nf"
+# Finder replacement and FTP, SFTP, WebDAV and Amazon s3 client
+cask "forklift"
 # High-performance media conversion utility
 cask "66hex/frame/frame", trusted: true
 # Open-source AI office suite
 cask "genoffice"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
-# Spreadsheet editor
-cask "gridcraft"
 # Speech to text application
 cask "handy"
 # Free and open-source media player
@@ -291,8 +291,6 @@ cask "thaw@beta"
 cask "tinycast"
 # Markdown knowledgebase manager
 cask "tolaria"
-# File transfer application
-cask "transmit"
 # Desktop application for Unsloth Studio
 cask "unsloth"
 # Virtual machines UI using QEMU
@@ -307,8 +305,6 @@ cask "wallspace"
 cask "whatsapp"
 # Window manager
 cask "wins"
-# Word processor
-cask "wordcraft"
 # REST, GraphQL and gRPC client
 cask "yaak"
 # Multiplayer code editor
