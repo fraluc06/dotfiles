@@ -227,8 +227,6 @@ cask "flectar-mail"
 cask "fluxdown"
 # Coding font with conventional letterforms featuring Nerd Fonts icons
 cask "font-maple-mono-normal-nf"
-# Finder replacement and FTP, SFTP, WebDAV and Amazon s3 client
-cask "forklift"
 # High-performance media conversion utility
 cask "66hex/frame/frame", trusted: true
 # Open-source AI office suite
@@ -243,6 +241,8 @@ cask "iina"
 cask "iloader"
 # Container runtime that runs Docker images in a Linux VM
 cask "kiri"
+# API client
+cask "kurlo"
 # Open-source cross-platform alternative to AirDrop
 cask "localsend"
 # Ventoy installer and disk image flasher
@@ -291,6 +291,8 @@ cask "thaw@beta"
 cask "tinycast"
 # Markdown knowledgebase manager
 cask "tolaria"
+# File transfer application
+cask "transmit"
 # Desktop application for Unsloth Studio
 cask "unsloth"
 # Virtual machines UI using QEMU
