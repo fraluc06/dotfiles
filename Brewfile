@@ -307,8 +307,6 @@ cask "wallspace"
 cask "whatsapp"
 # Window manager
 cask "wins"
-# REST, GraphQL and gRPC client
-cask "yaak"
 # Multiplayer code editor
 cask "zed"
 mas "Folder Quick Look", id: 6753110395
